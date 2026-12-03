@@ -1,0 +1,14 @@
+{
+  "run_id": "q30_b1_resnet18_se_s42",
+  "completed_epochs": 30,
+  "scheduled_epochs": 30,
+  "complete": true,
+  "test_used": false,
+  "best_epoch": 29,
+  "best_validation_accuracy": 0.9386,
+  "best_validation_loss": 0.21526633167266845,
+  "epoch_loop_seconds": 857.2072175999965,
+  "steady_epoch_seconds_median": 25.202985099997022,
+  "peak_allocated_mib": 496.28369140625,
+  "timing_scope": "Train + clean train subset + validation; includes worker startup; excludes checkpoint/plot/file writes"
+}

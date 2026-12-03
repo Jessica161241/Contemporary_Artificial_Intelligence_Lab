@@ -1,0 +1,32 @@
+{
+  "frozen_date": "2026-12-03",
+  "split_sha256": "8e505038999c282a5d13b0649f54f63aabb1e3f985f3a17522f5121f6fcb751a",
+  "selection_rule": "Highest validation accuracy; lower validation cross-entropy breaks ties",
+  "primary_run": "q30_b2_resnet18_mixup_s42",
+  "models": [
+    {
+      "run_id": "q30_a1_smallcnn_aug_s42",
+      "best_epoch": 30,
+      "validation_accuracy": 0.9204,
+      "validation_cross_entropy": 0.2642591728925705,
+      "checkpoint_sha256": "733476eba99bb94918d42cfdea3f10f9a868cf133247ec1b1db4a075e32b2323"
+    },
+    {
+      "run_id": "q30_b0_resnet18_s42",
+      "best_epoch": 30,
+      "validation_accuracy": 0.938,
+      "validation_cross_entropy": 0.2167171899318695,
+      "checkpoint_sha256": "e68b902bdf91dd614f1a535ef0162e5a717357cf18fd3305366545658480f989"
+    },
+    {
+      "run_id": "q30_b2_resnet18_mixup_s42",
+      "best_epoch": 29,
+      "validation_accuracy": 0.939,
+      "validation_cross_entropy": 0.2485654296875,
+      "checkpoint_sha256": "4f0be3276fcd3e2efd2916308c265459b4c95eebd24c7419df68d40698d24fb8"
+    }
+  ],
+  "test_policy": "Evaluate all three declared comparisons; do not reselect or tune using test results",
+  "training_seed": 42,
+  "inference_precision": "float32"
+}

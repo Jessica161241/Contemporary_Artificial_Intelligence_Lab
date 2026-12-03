@@ -1,0 +1,17 @@
+{
+  "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",
+  "torch": "2.7.1+cu118",
+  "torchvision": "0.22.1+cu118",
+  "numpy": "2.4.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cuda_runtime": "11.8",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "parameters": 11173962,
+  "split_sha256": "8e505038999c282a5d13b0649f54f63aabb1e3f985f3a17522f5121f6fcb751a",
+  "test_used": false,
+  "clean_train_count": 2000,
+  "validation_count": 5000,
+  "cudnn_deterministic": true,
+  "strict_deterministic_algorithms": false,
+  "resume_limit": "Persistent worker RNG states are not restored; resumed augmentation need not be bitwise identical"
+}

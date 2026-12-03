@@ -1,0 +1,14 @@
+{
+  "run_id": "a0_smallcnn_plain_s42",
+  "completed_epochs": 30,
+  "scheduled_epochs": 100,
+  "complete": false,
+  "test_used": false,
+  "best_epoch": 27,
+  "best_validation_accuracy": 0.812,
+  "best_validation_loss": 0.6302147535324096,
+  "epoch_loop_seconds": 544.5587234999966,
+  "steady_epoch_seconds_median": 15.862717999998495,
+  "peak_allocated_mib": 183.7373046875,
+  "timing_scope": "Train + clean train subset + validation; includes worker startup; excludes checkpoint/plot/file writes"
+}

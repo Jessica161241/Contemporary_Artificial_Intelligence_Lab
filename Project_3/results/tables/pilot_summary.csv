@@ -1,0 +1,3 @@
+run_id,model,parameters,compared_epochs,best_epoch,best_validation_accuracy,steady_epoch_seconds_median,peak_allocated_mib
+pilot_a1_s42,SmallCNN,1148874,5,4,0.739,11.583960299999944,183.7373046875
+pilot_b0_s42,CIFAR-ResNet18,11173962,5,4,0.75,36.39890064999963,436.78125

@@ -1,0 +1,29 @@
+{
+  "run_id": "q30_a1_smallcnn_aug_s42",
+  "split": "test",
+  "count": 10000,
+  "accuracy": 0.9123,
+  "macro_f1": 0.9122825174184003,
+  "cross_entropy": 0.2761248575925827,
+  "checkpoint_epoch": 30,
+  "primary_model": false,
+  "precision": "float32",
+  "batch_size": 256,
+  "workers": 0,
+  "inference_loop_seconds": 1.7971919999999955,
+  "error_example_positions": [
+    2405,
+    5176,
+    9227,
+    5642,
+    5548,
+    7311,
+    6584,
+    7802,
+    4139,
+    8616,
+    4194,
+    924
+  ],
+  "error_sampling": "Up to 6 highest-confidence errors, then up to 6 seeded random errors"
+}

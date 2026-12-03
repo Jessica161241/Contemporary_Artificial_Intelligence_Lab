@@ -1,0 +1,11 @@
+{
+  "basis": "First five pilot epochs; median of epochs 2-5",
+  "epochs_per_run": 100,
+  "runs": 6,
+  "baseline_only_hours": 4.6878756444444,
+  "estimated_hours_with_assumptions": 6.232099117499941,
+  "assumed_se_time_multiplier": 1.25,
+  "assumed_io_and_contingency_multiplier": 1.2,
+  "measured_se_full_epoch": false,
+  "test_used": false
+}

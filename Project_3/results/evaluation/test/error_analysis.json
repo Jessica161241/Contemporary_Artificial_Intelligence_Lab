@@ -1,0 +1,194 @@
+{
+  "models": {
+    "q30_a1_smallcnn_aug_s42": {
+      "correct": 9123,
+      "wrong": 877,
+      "mean_confidence_correct": 0.9655416492084055,
+      "mean_confidence_wrong": 0.7269891483991693,
+      "correct_loss_contribution": 0.03792582478305933,
+      "wrong_loss_contribution": 0.23819903867692152,
+      "cross_entropy_from_probabilities": 0.2761248634599809,
+      "top_confusions": [
+        {
+          "true": "dog",
+          "predicted": "cat",
+          "count": 82
+        },
+        {
+          "true": "cat",
+          "predicted": "dog",
+          "count": 76
+        },
+        {
+          "true": "truck",
+          "predicted": "automobile",
+          "count": 34
+        },
+        {
+          "true": "airplane",
+          "predicted": "ship",
+          "count": 29
+        },
+        {
+          "true": "bird",
+          "predicted": "deer",
+          "count": 28
+        },
+        {
+          "true": "frog",
+          "predicted": "cat",
+          "count": 27
+        },
+        {
+          "true": "bird",
+          "predicted": "cat",
+          "count": 26
+        },
+        {
+          "true": "automobile",
+          "predicted": "truck",
+          "count": 25
+        }
+      ]
+    },
+    "q30_b0_resnet18_s42": {
+      "correct": 9327,
+      "wrong": 673,
+      "mean_confidence_correct": 0.979111664923004,
+      "mean_confidence_wrong": 0.7818825956970941,
+      "correct_loss_contribution": 0.023219215973182925,
+      "wrong_loss_contribution": 0.20826207962226181,
+      "cross_entropy_from_probabilities": 0.23148129559544467,
+      "top_confusions": [
+        {
+          "true": "dog",
+          "predicted": "cat",
+          "count": 73
+        },
+        {
+          "true": "cat",
+          "predicted": "dog",
+          "count": 63
+        },
+        {
+          "true": "bird",
+          "predicted": "cat",
+          "count": 31
+        },
+        {
+          "true": "deer",
+          "predicted": "cat",
+          "count": 22
+        },
+        {
+          "true": "truck",
+          "predicted": "automobile",
+          "count": 22
+        },
+        {
+          "true": "frog",
+          "predicted": "cat",
+          "count": 21
+        },
+        {
+          "true": "ship",
+          "predicted": "airplane",
+          "count": 20
+        },
+        {
+          "true": "airplane",
+          "predicted": "ship",
+          "count": 18
+        }
+      ]
+    },
+    "q30_b2_resnet18_mixup_s42": {
+      "correct": 9366,
+      "wrong": 634,
+      "mean_confidence_correct": 0.8840542870096205,
+      "mean_confidence_wrong": 0.6167088311271337,
+      "correct_loss_contribution": 0.12346604044914937,
+      "wrong_loss_contribution": 0.1333416633890436,
+      "cross_entropy_from_probabilities": 0.256807703838193,
+      "top_confusions": [
+        {
+          "true": "cat",
+          "predicted": "dog",
+          "count": 57
+        },
+        {
+          "true": "dog",
+          "predicted": "cat",
+          "count": 54
+        },
+        {
+          "true": "truck",
+          "predicted": "automobile",
+          "count": 32
+        },
+        {
+          "true": "cat",
+          "predicted": "bird",
+          "count": 23
+        },
+        {
+          "true": "ship",
+          "predicted": "airplane",
+          "count": 20
+        },
+        {
+          "true": "deer",
+          "predicted": "bird",
+          "count": 19
+        },
+        {
+          "true": "frog",
+          "predicted": "bird",
+          "count": 18
+        },
+        {
+          "true": "dog",
+          "predicted": "bird",
+          "count": 17
+        }
+      ]
+    }
+  },
+  "paired_comparisons": [
+    {
+      "first": "q30_a1_smallcnn_aug_s42",
+      "second": "q30_b0_resnet18_s42",
+      "both_correct": 8877,
+      "both_wrong": 427,
+      "corrected_by_second": 450,
+      "new_errors_with_second": 246,
+      "net_correct_gain": 204
+    },
+    {
+      "first": "q30_a1_smallcnn_aug_s42",
+      "second": "q30_b2_resnet18_mixup_s42",
+      "both_correct": 8906,
+      "both_wrong": 417,
+      "corrected_by_second": 460,
+      "new_errors_with_second": 217,
+      "net_correct_gain": 243
+    },
+    {
+      "first": "q30_b0_resnet18_s42",
+      "second": "q30_b2_resnet18_mixup_s42",
+      "both_correct": 9092,
+      "both_wrong": 399,
+      "corrected_by_second": 274,
+      "new_errors_with_second": 235,
+      "net_correct_gain": 39
+    }
+  ],
+  "scope": "Descriptive analysis of frozen test predictions; no model reselection or tuning",
+  "paired_resnet_vs_mixup": {
+    "both_correct": 9092,
+    "both_wrong": 399,
+    "corrected_by_mixup": 274,
+    "new_errors_with_mixup": 235,
+    "net_correct_gain": 39
+  }
+}

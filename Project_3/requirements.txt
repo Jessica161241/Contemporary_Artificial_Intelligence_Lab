@@ -1,0 +1,8 @@
+# 已验证的环境为 my_env；现有依赖匹配时不必重新安装 PyTorch。
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+numpy==2.4.6
+matplotlib==3.10.9
+Pillow==12.1.1
+

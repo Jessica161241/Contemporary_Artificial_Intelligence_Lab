@@ -1,0 +1,36 @@
+{
+  "dataset": "CIFAR-10",
+  "source_url": "https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz",
+  "archive_md5": "c58f30108f718f92721af3b95e74349a",
+  "split_seed": 42,
+  "split_sha256": "8e505038999c282a5d13b0649f54f63aabb1e3f985f3a17522f5121f6fcb751a",
+  "train_count": 45000,
+  "validation_count": 5000,
+  "test_count": 10000,
+  "train_per_class": 4500,
+  "validation_per_class": 500,
+  "classes": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "mean": [
+    0.49183993285334954,
+    0.4825411911934911,
+    0.4468195834184369
+  ],
+  "std": [
+    0.24705073072319012,
+    0.24354212224302577,
+    0.261692213083228
+  ],
+  "statistics_scope": "45,000 training images only, without augmentation",
+  "test_usage": "Integrity/size checks only; no evaluation or model selection"
+}

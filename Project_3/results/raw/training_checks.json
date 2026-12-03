@@ -1,0 +1,8 @@
+{
+  "purpose": "Synthetic-input implementation checks, not model performance",
+  "mixup_loss_matches_soft_targets": true,
+  "se_weights_updated": true,
+  "mixup_training_accuracy_suppressed": true,
+  "amp_forward_backward": true,
+  "test_data_used": false
+}

@@ -1,0 +1,14 @@
+{
+  "run_id": "pilot_b0_s42",
+  "completed_epochs": 5,
+  "scheduled_epochs": 100,
+  "complete": false,
+  "test_used": false,
+  "best_epoch": 4,
+  "best_validation_accuracy": 0.75,
+  "best_validation_loss": 0.7513763424158096,
+  "epoch_loop_seconds": 211.63780119999956,
+  "steady_epoch_seconds_median": 36.39890064999963,
+  "peak_allocated_mib": 436.78125,
+  "timing_scope": "Train + clean train subset + validation; includes worker startup; excludes checkpoint/plot/file writes"
+}

@@ -1,0 +1,35 @@
+{
+  "run_id": "q30_b3_resnet18_se_mixup_s42",
+  "split": "test",
+  "count": 10000,
+  "accuracy": 0.9364,
+  "macro_f1": 0.9365014650499537,
+  "cross_entropy": 0.22079918923377992,
+  "checkpoint_epoch": 30,
+  "primary_model": true,
+  "precision": "float32",
+  "batch_size": 256,
+  "workers": 0,
+  "inference_loop_seconds": 3.4010643999999957,
+  "error_example_positions": [
+    4965,
+    8576,
+    1969,
+    7099,
+    5548,
+    2405,
+    6523,
+    7685,
+    4152,
+    8507,
+    4220,
+    910
+  ],
+  "error_sampling": "Up to 6 highest-confidence errors, then up to 6 seeded random errors",
+  "gradcam_positions": [
+    4965,
+    8576,
+    889,
+    7738
+  ]
+}

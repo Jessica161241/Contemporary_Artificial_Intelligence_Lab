@@ -1,0 +1,29 @@
+{
+  "run_id": "q30_b0_resnet18_s42",
+  "split": "test",
+  "count": 10000,
+  "accuracy": 0.9327,
+  "macro_f1": 0.9328058612712947,
+  "cross_entropy": 0.2314812877178192,
+  "checkpoint_epoch": 30,
+  "primary_model": false,
+  "precision": "float32",
+  "batch_size": 256,
+  "workers": 0,
+  "inference_loop_seconds": 3.1494037000011303,
+  "error_example_positions": [
+    5548,
+    9227,
+    2405,
+    6063,
+    665,
+    7545,
+    6228,
+    7556,
+    4055,
+    8545,
+    4139,
+    966
+  ],
+  "error_sampling": "Up to 6 highest-confidence errors, then up to 6 seeded random errors"
+}

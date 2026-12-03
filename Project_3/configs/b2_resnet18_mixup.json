@@ -1,0 +1,7 @@
+{
+  "experiment": "b2_resnet18_mixup", "model": "resnet18",
+  "attention": false, "augmentation": true, "mixup_alpha": 0.2, "dropout": 0.0,
+  "epochs": 100, "batch_size": 128, "workers": 2,
+  "learning_rate": 0.1, "momentum": 0.9, "weight_decay": 0.0005,
+  "warmup_epochs": 5, "seed": 42, "amp": true
+}

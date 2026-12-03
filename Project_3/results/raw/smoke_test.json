@@ -1,0 +1,118 @@
+{
+  "purpose": "Pipeline sanity check only; not validation/test performance",
+  "seed": 42,
+  "split_sha256": "8e505038999c282a5d13b0649f54f63aabb1e3f985f3a17522f5121f6fcb751a",
+  "images": 40,
+  "images_per_class": 4,
+  "augmentation": false,
+  "dropout": 0.0,
+  "official_training_indices": [
+    45827,
+    46116,
+    4592,
+    45064,
+    46908,
+    14096,
+    6967,
+    38610,
+    15034,
+    5575,
+    9802,
+    15443,
+    47684,
+    8082,
+    18109,
+    18111,
+    38404,
+    34215,
+    12417,
+    43553,
+    39694,
+    5690,
+    44687,
+    1156,
+    47240,
+    13180,
+    1536,
+    10649,
+    18923,
+    25572,
+    24941,
+    44166,
+    5672,
+    4812,
+    31244,
+    1671,
+    48652,
+    44698,
+    49086,
+    4665
+  ],
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "steps": 250,
+  "parameters": 1148874,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "elapsed_seconds": 4.064343500000177,
+  "peak_allocated_mib": 133.142578125,
+  "validation_transform_deterministic": true,
+  "dataloader_workers_checked": 2,
+  "history": [
+    {
+      "step": 0,
+      "clean_eval_loss": 2.3030526638031006,
+      "accuracy": 0.10000000149011612
+    },
+    {
+      "step": 25,
+      "clean_eval_loss": 0.5049869418144226,
+      "accuracy": 0.824999988079071
+    },
+    {
+      "step": 50,
+      "clean_eval_loss": 0.002734453184530139,
+      "accuracy": 1.0
+    },
+    {
+      "step": 75,
+      "clean_eval_loss": 0.0014220938319340348,
+      "accuracy": 1.0
+    },
+    {
+      "step": 100,
+      "clean_eval_loss": 0.0010617767693474889,
+      "accuracy": 1.0
+    },
+    {
+      "step": 125,
+      "clean_eval_loss": 0.0008424754487350583,
+      "accuracy": 1.0
+    },
+    {
+      "step": 150,
+      "clean_eval_loss": 0.0006830780184827745,
+      "accuracy": 1.0
+    },
+    {
+      "step": 175,
+      "clean_eval_loss": 0.0005710425321012735,
+      "accuracy": 1.0
+    },
+    {
+      "step": 200,
+      "clean_eval_loss": 0.00048502892605029047,
+      "accuracy": 1.0
+    },
+    {
+      "step": 225,
+      "clean_eval_loss": 0.0004176233778707683,
+      "accuracy": 1.0
+    },
+    {
+      "step": 250,
+      "clean_eval_loss": 0.00036491223727352917,
+      "accuracy": 1.0
+    }
+  ],
+  "passed": true
+}
